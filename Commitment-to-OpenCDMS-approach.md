@@ -1,6 +1,6 @@
 ## Options
 
-![OpenCDMS options](/opencdms/climsoft.org/raw/master/wiki/opencdms_options_v2.png)
+![OpenCDMS options](/opencdms/climsoft.org/raw/master/wiki/opencdms_options_v3.png)
 
 **Option 1:**
 

@@ -2,8 +2,9 @@
   - Contributing to [Climsoft](/opencdms/climsoft)/MCH/[R-Instat](/africanmathsinitiative/r-instat)/OpenCDMS discussions via Climsoft
   - Making MCH, CliDE and other project code available publically or privately
 - Future technologies
-  - The [workplan](/opencdms/OpenCDMS/wiki/Work-plan) includes tools/dependencies that may be required as part of an installation
+  - The work plan includes tools/dependencies that may be required as part of an installation
   - Technical architecture for Climsoft CDMS (versions 6 and 7)
+- Make progress on [work plan](/opencdms/OpenCDMS/wiki/Work-plan)
 - Data model approach
 - Opportunities to reuse existing code modules from Climsoft and MCH in OpenCDMS
 - Project and software name ("OpenCDMS")

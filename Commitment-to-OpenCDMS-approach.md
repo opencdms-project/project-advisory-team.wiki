@@ -1,14 +1,16 @@
 ## Options
 
+![OpenCDMS options](/opencdms/climsoft.org/raw/master/wiki/opencdms_options_v1.png)
+
 **Option 1:**
 
-> Roadmaps for MCH and CLIMSOFT to both conform with WMO CDMS Specifications independently
+> Develop roadmaps for MCH and CLIMSOFT to both conform with WMO CDMS Specifications independently
 
 Default option, but meaning to go ahead with a fragmented approach, however, more communication among the teams will be encouraged
 
-Explore ways to
-i) make MCH hydrology components available in CLIMSOFT and
-ii) link R-INSTAT (with Climatol etc (Jose’s work) integrated) to MCH to increase user communities and broaden applications
+Explore ways to:
+- make MCH hydrology components available in CLIMSOFT and
+- link R-INSTAT (with Climatol etc (Jose’s work) integrated) to MCH to increase user communities and broaden applications
 
 **Option 2:**
 

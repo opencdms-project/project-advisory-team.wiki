@@ -1,1 +1,2 @@
-Welcome to the OpenCDMS wiki!
+- [OpenCDMS development approach](/opencdms/OpenCDMS/wiki/Commitment-to-OpenCDMS-approach)
+- [Workplan](/opencdms/OpenCDMS/wiki/Work-plan)

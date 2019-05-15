@@ -4,7 +4,7 @@
 - Future technologies
   - The [workplan](/opencdms/OpenCDMS/wiki/Work-plan) includes tools/dependencies that may be required as part of an installation
   - Technical architecture for Climsoft CDMS (versions 6 and 7)
-- Data model
+- Data model approach
 - Reuse opportunities for existing algorithms as modules in OpenCDMS
 - Project and software name ("OpenCDMS")
 - Ownership of OpenCDMS

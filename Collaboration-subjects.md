@@ -7,3 +7,4 @@
 - Data model
 - Reuse opportunities for existing algorithms as modules in OpenCDMS
 - Project and software name ("OpenCDMS")
+- Ownership of OpenCDMS

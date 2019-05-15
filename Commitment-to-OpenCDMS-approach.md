@@ -1,0 +1,28 @@
+## Options
+
+**Option 1:**
+
+> Roadmaps for MCH and CLIMSOFT to both conform with WMO CDMS Specifications independently
+
+Default option, but meaning to go ahead with a fragmented approach, however, more communication among the teams will be encouraged
+
+Explore ways to
+i) make MCH hydrology components available in CLIMSOFT and
+ii) link R-INSTAT (with Climatol etc (Jose’s work) integrated) to MCH to increase user communities and broaden applications
+
+**Option 2:**
+
+> Continue to support CLIMSOFT and MCH users independently whilst collaborating on OpenCDMS to meet the full specifications
+
+Facilitate use of existing functionality and programmes of both systems for the new OpenCDMS project
+Stop CLIMSOFT and MCH support upon availability of new system with full CLIMSOFT and MCH functionality …
+
+**Option 3:**
+
+> Agree on moving forward together either CLIMSOFT VB or MCH PASCAL to achieve conformity with WMO Specs
+
+## Statement from the Climsoft Project
+
+> The preferred option of the Climsoft team is that we commit to “Climsoft” ceasing to exist in the next 4 years (in time for WMO congress) and that we will be part of a larger team working on OpenCDMS (Option 2).
+> 
+> However, we will continue to develop the “Climsoft” product and brand (including moving towards becoming a WMO compliant CDMS) until it is clear that Climsoft users can migrate to the new system (Option 1).

@@ -25,6 +25,6 @@ Stop CLIMSOFT and MCH support upon availability of new system with full CLIMSOFT
 
 ## Statement from the Climsoft Project
 
-> The preferred option of the Climsoft team is that we commit to “Climsoft” ceasing to exist in the next 4 years (in time for WMO congress) and that we will be part of a larger team working on OpenCDMS (Option 2).
+> The preferred option of the Climsoft team is that by 2023 (in time for WMO congress) we have a commitment to “Climsoft” ceasing to exist and that we will be part of a larger team working on OpenCDMS (Option 2).
 > 
 > However, we will continue to develop the “Climsoft” product and brand (including moving towards becoming a WMO compliant CDMS) until it is clear that Climsoft users can migrate to the new system (Option 1).

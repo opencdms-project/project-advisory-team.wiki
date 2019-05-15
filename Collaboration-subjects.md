@@ -6,6 +6,7 @@
   - Technical architecture for Climsoft CDMS (versions 6 and 7)
 - Make progress on [work plan](/opencdms/OpenCDMS/wiki/Work-plan)
 - Data model approach
+- Discussion of spreadsheet showing how Climsoft and MCH currently meet CDMS specifications
 - Opportunities to reuse existing code modules from Climsoft and MCH in OpenCDMS
 - Project and software name ("OpenCDMS")
 - Ownership of OpenCDMS

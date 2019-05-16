@@ -14,6 +14,8 @@ Explore ways to:
 
 > Continue to support Climsoft and MCH users independently whilst collaborating on OpenCDMS to meet the full specifications.
 
+![OpenCDMS options](/opencdms/climsoft.org/raw/master/wiki/opencdms_options_v3.png)
+
 - Facilitate use of existing functionality and programmes of both systems for the new OpenCDMS project
 - Stop Climsoft and MCH development upon availability of new system with full Climsoft and MCH functionality
 
@@ -21,7 +23,7 @@ Explore ways to:
 
 > Agree on moving forward together with either Climsoft (Visual Basic) Or MCH (Pascal) to achieve conformity with WMO Specifications
 
-# Statement from the Climsoft Project
+## Statement from the Climsoft Project
 
 > The preferred option of the Climsoft team is that by 2023 (in time for WMO congress) we can commit to ceasing development of Climsoft and that we will be part of a larger team working on OpenCDMS (Option 2).
 > 

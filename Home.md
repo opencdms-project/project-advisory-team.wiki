@@ -1,3 +1,4 @@
-- [OpenCDMS development approach](/opencdms/OpenCDMS/wiki/OpenCDMS-approach)
+- [OpenCDMS approach](/opencdms/OpenCDMS/wiki/OpenCDMS-approach)
+- [Project terminology](/opencdms/OpenCDMS/wiki/Terminology)
 - [Collaboration subjects](/opencdms/OpenCDMS/wiki/Collaboration-subjects)
 - [Workplan](/opencdms/OpenCDMS/wiki/Work-plan)

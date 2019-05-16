@@ -1,6 +1,6 @@
 - GitHub
-  - Contributing to [Climsoft](/opencdms/climsoft)/MCH/[R-Instat](/africanmathsinitiative/r-instat)/OpenCDMS discussions via Climsoft
-  - Making MCH, CliDE and other project code available publically or privately
+  - Contributing to [Climsoft](/opencdms/climsoft)/MCH/[R-Instat](/africanmathsinitiative/r-instat)/[OpenCDMS](/opencdms/OpenCDMS) discussions via GitHub
+  - Making MCH, CliDE and other project code available either publically or privately
 - Future technologies
   - The work plan includes tools/dependencies that may be required as part of an installation
   - Technical architecture for Climsoft CDMS (versions 6 and 7)

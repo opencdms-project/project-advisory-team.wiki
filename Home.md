@@ -2,4 +2,4 @@
 - [Collaboration subjects](/opencdms/opencdms-project/wiki/Collaboration-subjects)
 - [OpenCDMS approach](/opencdms/opencdms-project/wiki/OpenCDMS-approach)
 - [Workplan](/opencdms/opencdms-project/wiki/Work-plan)
-- [Report Climsoft MCH Workshop May 2019](/opencdms/opencdms-project/wiki/Report-Climsoft-MCH-Workshop-Reading,UK,May-2019)
+- [Report Climsoft MCH Workshop Reading,UK,May 2019](/opencdms/opencdms-project/wiki/Report-Climsoft-MCH-Workshop-Reading,UK,May-2019)

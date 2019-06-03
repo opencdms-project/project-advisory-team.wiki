@@ -1,1 +1,0 @@
-![Report Climsoft-MCH Coordination Meeting](https://github.com/opencdms/climsoft.org/blob/master/29052019Report_Climsoft-MCH%20Coordination%20Meeting.pdf)

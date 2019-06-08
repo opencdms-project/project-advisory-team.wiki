@@ -1,2 +1,2 @@
-- [Workplan](/opencdms/opencdms-project/wiki/Work-plan)
+- OpenCDMS [Workplan](/opencdms/opencdms-project/wiki/Work-plan)
 - [Workshops](/opencdms/opencdms-project/wiki/Workshops)

@@ -1,3 +1,7 @@
+**The contents of this page have been incorporated into the Climsoft-MCH Workshop 2019 [report](https://github.com/opencdms/opencdms-project/wiki/Workshops)**
+
+---
+
 ## Options
 
 ### Option 1

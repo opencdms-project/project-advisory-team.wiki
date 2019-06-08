@@ -1,3 +1,7 @@
+**The contents of this page have been incorporated into the Climsoft-MCH Workshop 2019 [report](https://github.com/opencdms/opencdms-project/wiki/Workshops)**
+
+---
+
 - GitHub
   - Contributing to [Climsoft](/opencdms/climsoft)/MCH/[R-Instat](/africanmathsinitiative/r-instat)/[OpenCDMS](/opencdms/opencdms-project) discussions via GitHub
   - Making MCH, CliDE and other project code available either publicly or privately

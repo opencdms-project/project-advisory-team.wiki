@@ -1,3 +1,5 @@
-- Climsoft-MCH Workshop, Reading, UK, May 2019. [Report](/opencdms/climsoft.org/blob/master/wiki/Report_Climsoft_MCH_Coordination_Meeting.pdf)
+### 2019
+
+- [Climsoft-MCH Workshop](/opencdms/opencdms-project/wiki/Workshop-Reading-May-2019), Reading, UK, May 2019.
 
 

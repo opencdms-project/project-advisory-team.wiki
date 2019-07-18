@@ -1,4 +1,4 @@
-* [How do I get hold of a copy of the software to install locally?](##how-do-i-get-hold-of-a-copy-of-the-software-to-install-locally)
+* [How do I get hold of a copy of the software to install locally?](#how-do-i-get-hold-of-a-copy-of-the-software-to-install-locally)
 
 #### How do I get hold of a copy of the software to install locally?
 

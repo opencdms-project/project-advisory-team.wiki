@@ -9,4 +9,4 @@
 - OpenCDMS project [overview](/opencdms/opencdms-project/wiki/Overview)
 - Previous [workshops](/opencdms/opencdms-project/wiki/Workshops)
 <!-- - [Work plan](/opencdms/opencdms-project/wiki/Work-plan) (not yet complete)-->
-- OpenCDMS [roadmap](/opencdms/opencdms-project/wiki/Roadmap)
+<!-- - OpenCDMS [roadmap](/opencdms/opencdms-project/wiki/Roadmap)-->

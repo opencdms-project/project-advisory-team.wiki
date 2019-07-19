@@ -6,9 +6,9 @@
 
 ### Illustration of OpenCDMS development approach
 
-![OpenCDMS development approach](https://github.com/opencdms/climsoft.org/blob/master/wiki/opencdms_options_v4.png?raw=true)
+![OpenCDMS development approach](https://user-images.githubusercontent.com/2097922/59518814-691dc580-8ebe-11e9-8947-d3da29f15128.PNG)
 
-(Based on option 2 from meeting report. Updated 2019-05-16)
+(Based on option 2 from meeting report. Updated 2019-06-14)
 
 ### Joint statement from workshop
 

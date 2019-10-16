@@ -1,4 +1,4 @@
-Welcome to our collaborative documentation for the **OpenCDMS project**. The image below shows the main sections of the OpenCDMS organisation on GitHub.
+Welcome to the collaborative documentation for **open source CDMS software development**. The image below shows the main sections of the OpenCDMS organisation on GitHub.
 
 [![The OpenCDMS GitHub organisation](https://raw.githubusercontent.com/opencdms/climsoft.org/master/wiki/opencdms_github_v2.png)](http://www.github.com/opencdms)
 

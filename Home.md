@@ -5,6 +5,7 @@
 ## Wiki documents
 - Overview of [CDMS solutions](/opencdms/opencdms-project/wiki/Overview-of-CDMS-solutions), including CliDE, Climsoft and MCH
 - OpenCDMS project [overview](/opencdms/opencdms-project/wiki/Overview)
+- Proposed [work packages](OpenCDMS-Initiative-Work-Packages)
 - Previous [workshops](/opencdms/opencdms-project/wiki/Workshops)
 <!-- - [Work plan](/opencdms/opencdms-project/wiki/Work-plan) (not yet complete)-->
 <!-- - OpenCDMS [roadmap](/opencdms/opencdms-project/wiki/Roadmap)-->

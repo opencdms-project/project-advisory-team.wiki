@@ -6,7 +6,7 @@
 ---
 
 ### 1. Work package 1 – OpenCDMS Data Model
-Strategic activity involving the broadest possible community to create a reference data model.
+Strategic activity involving the broadest possible community to create a next generation reference data model.
 
 ---
 

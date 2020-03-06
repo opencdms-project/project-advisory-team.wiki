@@ -23,7 +23,7 @@ R-modules like R-Instat and Climatol. Activities may be aligned with the Climate
 ---
 
 ### 4. Work package 4 – User Interface
-This work packages encompasses two options. A traditional web application that extends existing available server-side solutions with minimal solutions and/or a modern client-side Progressive Web Application (PWA) that provides desktop and mobile solutions on multiple devices and platforms form a single code-base. A PWA has the ability to continue to function even when the device is not online.
+This work packages encompasses two options. A traditional web application that extends existing available server-side solutions with minimal additional funding and/or a modern client-side Progressive Web Application (PWA) that provides desktop and mobile solutions on multiple devices and platforms form a single code-base. A PWA has the ability to continue to function even when the device is not online.
 
 ---
 

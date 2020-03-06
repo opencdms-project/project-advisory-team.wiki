@@ -10,7 +10,7 @@ Strategic activity involving the broadest possible community to create a referen
 
 ---
 
-### 2. Work package 2 – OpenCDMS Data API v1 *
+### 2. Work package 2 – OpenCDMS Data API v1
 Deliver a production-ready implementation of the OpenCDMS Data API that can be installed in every participating country alongside their chosen CDMS implementation.
 
 *This activity is currently being funded through ACP Project work package 2.4*

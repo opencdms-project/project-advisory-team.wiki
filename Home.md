@@ -3,9 +3,8 @@
 - [OpenCDMS project](https://github.com/opencdms/opencdms-project/issues) discussions
 
 ## Wiki documents
-- Overview of [CDMS solutions](/opencdms/opencdms-project/wiki/Overview-of-CDMS-solutions), including CliDE, Climsoft and MCH
-- OpenCDMS project [overview](/opencdms/opencdms-project/wiki/Overview)
+- Overview of [CDMS solutions](Overview-of-CDMS-solutions), including CliDE, Climsoft and MCH
+- OpenCDMS project [overview](Overview)
 - Proposed [work packages](OpenCDMS-Initiative-Work-Packages)
-- Previous [workshops](/opencdms/opencdms-project/wiki/Workshops)
-<!-- - [Work plan](/opencdms/opencdms-project/wiki/Work-plan) (not yet complete)-->
-<!-- - OpenCDMS [roadmap](/opencdms/opencdms-project/wiki/Roadmap)-->
+- Previous [workshops](Workshops)
+<!-- - OpenCDMS [roadmap](Roadmap)-->

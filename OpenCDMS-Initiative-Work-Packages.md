@@ -17,7 +17,7 @@ Deliver a production-ready implementation of the OpenCDMS Data API that can be i
 
 ---
 
-### 3. Work package 3 – Products and service
+### 3. Work package 3 – Products and services
 R-modules like R-Instat and Climatol. Activities may be aligned with the Climate Services Toolkit.
 
 ---

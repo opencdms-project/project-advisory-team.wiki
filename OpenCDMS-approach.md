@@ -1,34 +1,12 @@
-**The contents of this page have been incorporated into the Climsoft-MCH Workshop 2019 [report](https://github.com/opencdms/opencdms-project/wiki/Workshops)**
+The OpenCDMS project balances two complementary approaches:
+Approach 1 aims to build on existing solutions, in an open-source environment. Specific aims:
+•	Engage with existing and future users, managers and funders of systems so they understand the benefits of improving techniques and tools;
+•	Collect and if possible transition existing system which are currently closed into open-source to ensure that knowledge is not lost;
+•	Build skills and knowledge among the contributors (which includes users, service managers and developers) (since many users and service managers of current open-source systems are based in developing and least-developed countries, this is about empowerment, as well as ensuring that the needs of these users are fully recognised in the software priorities);
+•	Develop existing systems so they incorporate best-practice processes and algorithms (as identified in Approach 2). 
 
----
-
-## Options
-
-### Option 1
-
-> Develop roadmaps for both MCH and Climsoft to conform with WMO CDMS Specifications independently (no OpenCDMS)
-
-Default option, meaning to go ahead with a fragmented approach, however, more communication among the teams will be encouraged.
-
-Explore ways to:
-- make MCH hydrology components available in Climsoft
-- link R-INSTAT (with Jose Climatol integrated) to MCH to increase user communities and broaden applications
-
-### Option 2
-
-> Continue to support Climsoft and MCH users independently whilst collaborating on OpenCDMS to meet the full specifications.
-
-![OpenCDMS options](/opencdms/climsoft.org/raw/master/wiki/opencdms_options_v4.png)
-
-- Facilitate use of existing functionality and programmes of both systems for the new OpenCDMS project
-- Stop Climsoft and MCH development upon availability of new system with full Climsoft and MCH functionality
-
-### Option 3
-
-> Agree on moving forward together with either Climsoft (Visual Basic) Or MCH (Pascal) to achieve conformity with WMO Specifications
-
-## Statement from the Climsoft Project
-
-> The preferred option of the Climsoft team is that by 2023 (in time for WMO congress) we can commit to ceasing development of Climsoft and that we will be part of a larger team working on OpenCDMS (Option 2).
-> 
-> However, we will continue to develop the Climsoft product and brand (including progressing towards becoming a WMO compliant CDMS) until it is clear that Climsoft users will migrate to the new system (Option 1).
+Approach 2 is design-led and involves a wider group of stakeholders:
+•	The “reference” function enables testing of processes and algorithms in all operational systems against accepted best-practice;
+•	Peer review (which is implicit in the open-source process) ensures that processes and algorithms represent the best knowledge and skills; 
+•	It recognises that many among this wider group would not want to use some or any of the software developed under Approach 1, but would still value the encapsulated knowledge and skills;
+•	It recognises that future systems using new technologies need to implement the best-practice processes and algorithms, while including features which are introduced by those technologies (e.g. permissions and access control)

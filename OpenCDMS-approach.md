@@ -5,6 +5,8 @@ The OpenCDMS project balances two complementary approaches:
 * Build skills and knowledge among the contributors (which includes users, service managers and developers) (since many users and service managers of current open-source systems are based in developing and least-developed countries, this is about empowerment, as well as ensuring that the needs of these users are fully recognised in the software priorities);
 * Develop existing systems so they incorporate best-practice processes and algorithms (as identified in Approach 2). 
 
+See [OpenCDMS Options](OpenCDMS-Options) for a discussion of ways to implement Approach 1.
+
 **Approach 2** is design-led and involves a wider group of stakeholders:
 * The “reference” function enables testing of processes and algorithms in all operational systems against accepted best-practice;
 * Peer review (which is implicit in the open-source process) ensures that processes and algorithms represent the best knowledge and skills; 

@@ -13,4 +13,4 @@ The OpenCDMS Organisation has a number of repositories, and links to others:
 
 Linked 
 - [Climsoft](https://github.com/climsoft/Climsoft) - This repository contains all of the code for Climsoft Desktop for Windows. Discussions related to Climsoft development can be found on the repository's [issues](https://github.com/climsoft/Climsoft/issues) tab, and the repository also contains a [wiki](https://github.com/climsoft/Climsoft/wiki) for the Climsoft project.
-- [MCH](www.github.com/opencdms/mch) - The [issues](www.github.com/opencdms/mch/issues) tab in this repository provides a place for discussions that are specific to MCH and therefore do not belong in opencdms-project or climsoft issues. It is possible that the MCH code may be added to this repository in the future.
+- [MCH](http://www.wmo.int/pages/prog/hwrp/mch/) - The code for MCH is currently held in the WMO website. It is possible that the MCH code may be added to this repository in the future.

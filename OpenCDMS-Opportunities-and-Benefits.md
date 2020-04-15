@@ -7,6 +7,6 @@ The OpenCDMS project aims to facilitate solutions to a number of problems:
 
 The long-term **benefit** of the Project is to improve management of time-series observation data as a permanent public-good asset of national governments, for use in an increasing range of applications and services.
 
-**Opportunities **include an increasing awareness of the value of open-source software, and of the tools available to develop this in a co-operative manner; increased awareness of the need for data rescue (digitising data from paper and obsolete media such as microfiche) and manage these data effectively; funding for implementation of future-proof CDMS.
+**Opportunities** include an increasing awareness of the value of open-source software, and of the tools available to develop this in a co-operative manner; increased awareness of the need for data rescue (digitising data from paper and obsolete media such as microfiche) and manage these data effectively; funding for implementation of future-proof CDMS.
 
-A potential long-term **opportunity **would be to integrate the present to historical observation processing of OpenCDMS with the near-real-time observation processing of OpenWIS, by ensuring storage at the point of observation is integrated with the data access required for NWP applications.
+A potential long-term **opportunity** would be to integrate the present to historical observation processing of OpenCDMS with the near-real-time observation processing of OpenWIS, by ensuring storage at the point of observation is integrated with the data access required for NWP applications.

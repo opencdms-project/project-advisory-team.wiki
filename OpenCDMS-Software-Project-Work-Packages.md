@@ -1,7 +1,7 @@
 ### 0. Administration
 - Online Meetings
 - OpenWIS project charter
-- ...
+- 'Towards an Open CDMS' journal publication
 
 ---
 

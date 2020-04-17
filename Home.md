@@ -8,6 +8,6 @@
 - [OpenCDMS Approach](OpenCDMS-Approach) 
 - Overview of [CDMS solutions](Overview-of-CDMS-solutions), including CliDE, Climsoft and MCH
 - OpenCDMS project [overview](Overview)
-- Proposed [work packages](OpenCDMS-Initiative-Work-Packages)
+- Proposed [work packages](OpenCDMS-Software-Project-Work-Packages)
 - Previous [workshops](Workshops)
 <!-- - OpenCDMS [roadmap](Roadmap)-->

@@ -1,4 +1,4 @@
-** DRAFT SUMMARY **
+**DRAFT SUMMARY**
 
 ## Date/Time
 

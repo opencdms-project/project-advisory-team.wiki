@@ -2,7 +2,7 @@
 
 ## Date/Time
 
-[Wednesday 27 July 2020 18h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=22&hour=13&min=0&sec=0&p1=87&p2=170&p3=155&p4=191&p5=215&p6=152&p7=136)
+[Wednesday 27 July 2020 13h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=7&day=22&hour=13&min=0&sec=0&p1=87&p2=170&p3=155&p4=191&p5=215&p6=152&p7=136)
 
 ## Location
 
@@ -31,13 +31,13 @@ This raised the following questions:
 1. What would OpenCDMS need to achieve to differentiate it from other solutions such that it may be adopted by large met services?
 2. Is our current approach likely to lead to widespread adoption of:
    a) an OpenCDMS API standard
-   b) the OpenCDMS software solution
+   b) an OpenCDMS software solution
 
 Actions arising: [A1](#actions), [A2](#actions)
 
 ### 2. Bottom up collaboration
 
-Ian introduced the idea of formalising a "Climsoft/MCH collaboration"
+Ian introduced the idea of formalising the "Climsoft/MCH collaboration" as a sub-group of the project with an emphasis on training and 
 
 ### 3. Going forward
 
@@ -55,10 +55,7 @@ Ian introduced the idea of formalising a "Climsoft/MCH collaboration"
 
 *Actions for OpenCDMS Project members*
 - A1 ([#api/3](https://github.com/opencdms/api/issues/3)) Add information on existing APIs to OpenCDMS API documentation
-- A2 ([#23](https://github.com/opencdms/opencdms-project/issues/22)) Create a strategy to outline how to encourage future OpenCDMS adoption
-
-*Additional actions*
-- A? Review process for holding online meetings (@isedwards to check with @peerwmo what may have gone wrong with Microsoft Teams WRT being able to initiate the meeting)
+- A2 ([#24](https://github.com/opencdms/opencdms-project/issues/22)) Create a strategy to outline how to encourage future OpenCDMS adoption
 
 ## Next meeting
 

@@ -1,6 +1,4 @@
-## Climsoft/MCH
-
-Meetings of the [Climsoft/MCH Collaboration](Terminology#user-content-climsoftmch)
+## ACP 2.4.2 Technical meetings
 
 | Meeting date | Summary |
 |--------------|---------|

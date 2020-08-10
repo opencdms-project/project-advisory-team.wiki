@@ -35,7 +35,7 @@ Actions arising: [A1](#actions), [A2](#actions)
 
 ### 2. Bottom up collaboration
 
-[@isedwards](/isedwards) reintroduced the idea of separating technical meetings relating to the ACP Project from OpenCDMS technical meetings. The current group should focus on the near-term concrete deliverables required in the ACP Project this year and focus on tasks that progress establishing good software engineering practices including collaborating online using version control and writing automated tests.
+[@isedwards](/isedwards) reintroduced the idea of separating technical meetings relating to the ACP Project from OpenCDMS technical meetings. The current group should focus on the near-term concrete deliverables required in the ACP Project this year and focus on tasks that progress establishing good software engineering practices including collaborating online using version control and writing automated tests. Specifically, the current team will initially focus on the creation of the process library.
 
 Actions arising: [A3](#actions), [A4](#actions)
 

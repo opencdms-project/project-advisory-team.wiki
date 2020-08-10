@@ -25,6 +25,9 @@ The group discussed the following issues in depth and decided whether or not to 
 |-|-|-|-|-|-|-|-|
 |Added to project board|✔|✔|✔|✔|✔|✔| |
 
+Further, it was decided not to pursue image tests at this stage. The general aim is to start implementing automated tests, the fact that the first example chosen returned an image was unfortunate in terms of the increased complexity.
+
+
 ## Decisions
 
 * Issue [#process/7](https://github.com/opencdms/process/issues/7) was not added to the project board because it would develop new functionality instead of sharing existing capabilities. However, it should be noted that a client-side wind rose implementation would be the most obvious test of a web API

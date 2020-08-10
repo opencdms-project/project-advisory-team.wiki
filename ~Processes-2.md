@@ -8,7 +8,7 @@ Online (skype for business)
 
 ## Agenda
 
-1. Discuss technical approach, timeframe and any blockers relating to actions [[A3 and A4 from previous meeting|~-2020-07-22-ACP-2.4.2-Technical-Meeting#actions]]. Add tasks to Kanban project board.
+1. Discuss technical approach, timeframe and any blockers relating to actions [[A3 and A4 from previous meeting|~Processes-1#actions]]. Add tasks to Kanban project board.
 - A3: Identify sample data for wind speed and wind direction from: Climsoft, MCH and CliDE
 - A4: Identify windrose modules that can be documented and called with test data for: R-Instat, Climatol, MCH and CliDE
 
@@ -40,6 +40,6 @@ The kanban [project board](https://github.com/orgs/opencdms/projects/2) was upda
 ## Next meeting
 
 
-[[2020-08-05 ACP-2.4.2 Technical Meeting|~-2020-08-05-ACP-2.4.2-Technical-Meeting]] [Wednesday 5 August 2020 12h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=8&day=5&hour=12&min=0&sec=0&p1=87&p2=170&p3=155&p4=191&p5=215&p6=152&p7=136)
+[[~Processes-3]] [Wednesday 5 August 2020 12h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=8&day=5&hour=12&min=0&sec=0&p1=87&p2=170&p3=155&p4=191&p5=215&p6=152&p7=136)
 
-[[Previous meeting|~-2020-07-22-ACP-2.4.2-Technical-Meeting]]
+[[Previous meeting|~Processes-1]]

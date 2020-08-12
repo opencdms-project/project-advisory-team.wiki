@@ -11,4 +11,4 @@
 
 | Meeting date | Summary |
 |--------------|---------|
-| [2020-07-15] | First meeting of the PMC as an interim group, with the aim to set up and approve long-term structures | 
+| [2020-07-15](https://github.com/opencdms/opencdms-project/wiki/PMC-Meeting-15072020-minutes) | First meeting of the PMC as an interim group, with the aim to set up and approve long-term structures | 

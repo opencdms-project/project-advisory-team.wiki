@@ -5,4 +5,4 @@
 | [2020-07-22](https://github.com/opencdms/opencdms-project/wiki/~Processes-1) | The focus of this meeting was to restructure the way we approach technical meetings | 
 | [2020-07-29](https://github.com/opencdms/opencdms-project/wiki/~Processes-2) | Discuss current development tasks in depth and add to project kanban board |
 | [2020-08-05](https://github.com/opencdms/opencdms-project/wiki/~Processes-3) | Further divide technical work into three layers, going forward this meeting series will focus on documenting, isolating and testing capabilities in existing solutions |
-| [2020-08-12](https://github.com/opencdms/opencdms-project/wiki/~Processes-4) | Process catalogue |
+| [2020-08-12](https://github.com/opencdms/opencdms-project/wiki/~Processes-4) | Process catalogue discussion and planning |

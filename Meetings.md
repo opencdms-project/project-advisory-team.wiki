@@ -6,3 +6,9 @@
 | [2020-07-29](https://github.com/opencdms/opencdms-project/wiki/~Processes-2) | Discuss current development tasks in depth and add to project kanban board |
 | [2020-08-05](https://github.com/opencdms/opencdms-project/wiki/~Processes-3) | Further divide technical work into three layers, going forward this meeting series will focus on documenting, isolating and testing capabilities in existing solutions |
 | [2020-08-12](https://github.com/opencdms/opencdms-project/wiki/~Processes-4) | Process catalogue discussion and planning |
+
+## Project Management Committee
+
+| Meeting date | Summary |
+|--------------|---------|
+| [2020-07-15] | First meeting of the PMC as an interim group, with the aim to set up and approve long-term structures | 

@@ -1,4 +1,4 @@
-## Technical meetings - process library
+## Technical meetings - Initial Process Library Working Group
 
 | Meeting date | Summary |
 |--------------|---------|

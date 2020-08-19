@@ -1,6 +1,6 @@
 # Initial Process Library Working Group (IPL-WG)
 
-- **Co-ordinator**: Ian Edwards
+- **Coordinator**: Ian Edwards
 - **Timeline**: Work on an initial process library shall be conducted and closed in 2020
 - **Baseline**: Following best-practice agile software development to avoid technical debt and ensure repeatability of results using Python as a common language
 - **Deliverables**:

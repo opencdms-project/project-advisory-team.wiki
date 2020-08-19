@@ -1,6 +1,6 @@
 # Simple Web API Working Group (SWA-WG)
 
-- **Co-ordinator**: Ian Edwards
+- **Coordinator**: Ian Edwards
 - **Timeline**: Work on a simple web api shall be conducted and closed in 2020
 - **Deliverables**:
 

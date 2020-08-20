@@ -10,7 +10,7 @@
     - Automated documentation generation
     - A Python wrapper around each relevant MCH process and Climsoft R Process
     - Each wrapper is a simple function or method that includes a docstring
-    - The docstring defines the purpose, inputs and outputs of the process and will be used to automatically build documentation on available proc esses   
+    - The docstring defines the purpose, inputs and outputs of the process and will be used to automatically build documentation on available processes   
     - The function may remain empty, or may include a call to the corresponding Pascal, R or Python function that would execute the requested process
 
   b) Create the initial structure for automated tests and continuous integration with:

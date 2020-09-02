@@ -1,6 +1,6 @@
 # Data Model Review Working Group (DMR-WG)
 
-- **Coordinator**: TBD
+- **Coordinator**: Denis Stuber
 - **Timeline**: Work on a review of existing CDMS data models shall be conducted and closed in 2020
 - **Deliverables**:
 

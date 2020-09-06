@@ -1,0 +1,3 @@
+- [Simple Web API (SWA-WG)](https://github.com/opencdms/opencdms-project/wiki/WG-Simple-Web-API)
+- [Initial Process Library (IPL-WG)](https://github.com/opencdms/opencdms-project/wiki/WG-Initial-Process-Library)
+- [Data Model Review (DMR-WG)](https://github.com/opencdms/opencdms-project/wiki/WG-Data-Model-Review)

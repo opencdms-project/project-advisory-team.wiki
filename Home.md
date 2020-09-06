@@ -12,4 +12,5 @@
 - Proposed [work packages](OpenCDMS-Software-Project-Work-Packages)
 - Previous [workshops](Workshops)
 - [Meetings](Meetings)
+- [Working groups](Working-groups)
 <!-- - OpenCDMS [roadmap](Roadmap)-->

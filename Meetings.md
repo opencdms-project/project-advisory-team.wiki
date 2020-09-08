@@ -1,4 +1,15 @@
-## Technical meetings - Initial Process Library Working Group
+# Project-level meetings
+
+## Project Advisory Team
+
+| Meeting date | Summary |
+|--------------|---------|
+| [2020-07-15](~PAT-2020-07-15) | Meeting of the OpenCDMS Community aiming to approve long-term structures for Project Management Committee (PMC) and Project Advisory Team (PAT) | 
+
+
+# Technical meetings
+
+## Initial Process Library Working Group (IPL-WG)
 
 | Meeting date | Summary |
 |--------------|---------|
@@ -8,9 +19,3 @@
 | [2020-08-12](https://github.com/opencdms/opencdms-project/wiki/~Processes-4) | Process catalogue initiation and planning |
 | [2020-08-26](https://github.com/opencdms/opencdms-project/wiki/~Processes-5) | Discussion on contents of completed initial process catalogue |
 | [2020-09-09](https://github.com/opencdms/opencdms-project/wiki/~Processes-6) | <!--Returning focus to wind rose end-to-end example--> |
-
-## Project Management Committee
-
-| Meeting date | Summary |
-|--------------|---------|
-| [2020-07-15](https://github.com/opencdms/opencdms-project/wiki/PMC-Meeting-15072020-minutes) | First meeting of the PMC as an interim group, with the aim to set up and approve long-term structures | 

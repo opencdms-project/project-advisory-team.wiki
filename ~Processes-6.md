@@ -20,8 +20,8 @@ Microsoft Teams
 ## Notes
 
 ### 1. September challenge: end-to-end demonstration
-
-  - Make historic CLICOM data available in wmo-im/CLICOM/data/central-western-africa in original CLICOM/CSV format
+  - Make historic CLICOM data available in `wmo-im/CLICOM/data/central-western-africa` in original CLICOM/CSV format
+  - [MIDAS Open](https://www.ceda.ac.uk/blog/uk-weather-station-records-now-freely-available-to-all-midas-open/)
   - 
   - The objects that we are passing around are based on Panda's DataFrame
   - `connector` vs [`adapter`](http://www.wmo.int/pages/prog/hwrp/chy/whos/documents/WHOS_Phase-II_Initial_Implementation_Plan.pdf) (from '[adapter pattern](https://en.wikipedia.org/wiki/Adapter_pattern)') vs [`provider`](https://github.com/geopython/pygeoapi/tree/master/pygeoapi/provider) vs [`dialect`](https://docs.sqlalchemy.org/en/13/dialects/)

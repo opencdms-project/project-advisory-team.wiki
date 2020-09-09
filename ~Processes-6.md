@@ -21,18 +21,16 @@ Microsoft Teams
 
 ### 1. September challenge: end-to-end demonstration
 
-  - Make historic CLICOM data available in wmo-im/CLICOM/data/central-western-africa (in original CLICOM/CSV format)
+  - Make historic CLICOM data available in wmo-im/CLICOM/data/central-western-africa in original CLICOM/CSV format
+  - 
   - The objects that we are passing around are based on Panda's DataFrame
   - `connector` vs [`adapter`](http://www.wmo.int/pages/prog/hwrp/chy/whos/documents/WHOS_Phase-II_Initial_Implementation_Plan.pdf) (from '[adapter pattern](https://en.wikipedia.org/wiki/Adapter_pattern)') vs [`provider`](https://github.com/geopython/pygeoapi/tree/master/pygeoapi/provider) vs [`dialect`](https://docs.sqlalchemy.org/en/13/dialects/)
 
 ### 2. AOB
   - Propose SWA-WG begins work once current epic is complete
-  - Do we need a working group for a grammar demo?
+  - Grammar, web components and OpenCDMS Platform
 
 ### 3. Next meeting date (proposed 23rd September)
-
-
-
 
 ## Decisions
 

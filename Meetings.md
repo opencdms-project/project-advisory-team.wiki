@@ -13,7 +13,7 @@
 
 | Meeting date | Summary |
 |--------------|---------|
-| [2020-07-22](https://github.com/opencdms/opencdms-project/wiki/~IPL-WG-2020-07-27) | The focus of this meeting was to restructure the way we approach technical meetings | 
+| [2020-07-22](https://github.com/opencdms/opencdms-project/wiki/~IPL-WG-2020-07-22) | The focus of this meeting was to restructure the way we approach technical meetings | 
 | [2020-07-29](https://github.com/opencdms/opencdms-project/wiki/~IPL-WG-2020-07-29) | Discuss current development tasks in depth and add to project kanban board |
 | [2020-08-05](https://github.com/opencdms/opencdms-project/wiki/~IPL-WG-2020-08-05) | Further divide technical work into three layers, going forward this meeting series will focus on documenting, isolating and testing capabilities in existing solutions |
 | [2020-08-12](https://github.com/opencdms/opencdms-project/wiki/~IPL-WG-2020-08-12) | Process catalogue initiation and planning |

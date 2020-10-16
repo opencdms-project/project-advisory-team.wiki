@@ -20,3 +20,4 @@
 | [2020-08-26](https://github.com/opencdms/opencdms-project/wiki/~IPL-WG-2020-08-26) | Discussion on contents of completed initial process catalogue |
 | [2020-09-09](https://github.com/opencdms/opencdms-project/wiki/~IPL-WG-2020-09-09) | Returning focus to wind rose end-to-end example, demo by end Sep 2020 |
 | [2020-09-23](https://github.com/opencdms/opencdms-project/wiki/~IPL-WG-2020-09-23) | Demonstration of windrose plotting using `pyopencdms` and climatol |
+| [2020-10-14](https://github.com/opencdms/opencdms-project/wiki/~IPL-WG-2020-10-14) | Commitments from team for work over the next two months |

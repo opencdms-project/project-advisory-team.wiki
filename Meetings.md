@@ -21,3 +21,5 @@
 | [2020-09-09](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-09-09) | Returning focus to wind rose end-to-end example, demo by end Sep 2020 |
 | [2020-09-23](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-09-23) | Demonstration of windrose plotting using `pyopencdms` and climatol |
 | [2020-10-14](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-10-14) | Commitments from team for work over the next two months |
+| [2020-10-21](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-10-21) | Progress updates |
+| [2020-11-04](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-11-04) | |

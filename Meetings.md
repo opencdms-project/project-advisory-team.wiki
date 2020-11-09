@@ -2,10 +2,7 @@
 
 ## Project Advisory Team
 
-| Meeting date | Summary |
-|--------------|---------|
-| [2020-07-15](~PAT-2020-07-15) | Meeting of the OpenCDMS Community aiming to approve long-term structures for Project Management Committee (PMC) and Project Advisory Team (PAT) | 
-
+Approved minutes from OpenCDMS Project Advisory Team meetings are available [in PDF format](https://github.com/opencdms/opencdms-project/tree/master/meetings).
 
 # Technical meetings
 

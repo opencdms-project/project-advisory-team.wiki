@@ -1,12 +1,9 @@
-# Project-level meetings
+## Project Advisory Team (PAT)
 
-## Project Advisory Team
+Adopted meeting reports from the OpenCDMS Project Advisory Team meetings are available [in PDF format](https://github.com/opencdms/opencdms-project/tree/master/meetings).
 
-Approved minutes from OpenCDMS Project Advisory Team meetings are available [in PDF format](https://github.com/opencdms/opencdms-project/tree/master/meetings).
-
-# Technical meetings
-
-## Project Technical Team
+--- 
+## Project Technical Team (PTT)
 
 | Meeting date | Summary |
 |--------------|---------|

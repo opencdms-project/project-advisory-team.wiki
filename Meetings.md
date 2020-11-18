@@ -1,7 +1,11 @@
 ## Project Advisory Team (PAT)
 
-Adopted meeting reports from the OpenCDMS Project Advisory Team meetings are available in:
-- [PDF format](https://github.com/opencdms/opencdms-project/tree/master/meetings)
+Adopted meeting reports from the OpenCDMS Project Advisory Team meetings are available in [PDF format](https://github.com/opencdms/opencdms-project/tree/master/meetings):
+- [2020-07-15_OpenCDMS_Project_Advisory_Team.pdf](https://github.com/opencdms/opencdms-project/blob/master/meetings/2020-07-15_OpenCDMS_Project_Advisory_Team.pdf)
+- [2020-08-19_OpenCDMS_Project_Advisory_Team.pdf](https://github.com/opencdms/opencdms-project/blob/master/meetings/2020-08-19_OpenCDMS_Project_Advisory_Team.pdf)
+- [2020-09-02_OpenCDMS_Project_Advisory_Team.pdf](https://github.com/opencdms/opencdms-project/blob/master/meetings/2020-09-02_OpenCDMS_Project_Advisory_Team.pdf)
+- [2020-09-22_OpenCDMS_Project_Advisory_Team.pdf](https://github.com/opencdms/opencdms-project/blob/master/meetings/2020-09-22_OpenCDMS_Project_Advisory_Team.pdf)
+- [2020-10-07_OpenCDMS_Project_Advisory_Team.pdf](https://github.com/opencdms/opencdms-project/blob/master/meetings/2020-10-07_OpenCDMS_Project_Advisory_Team.pdf)
 
 --- 
 ## Project Technical Team (PTT)

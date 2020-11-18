@@ -18,3 +18,6 @@ Adopted meeting reports from the OpenCDMS Project Advisory Team meetings are ava
 | [2020-10-14](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-10-14) | Commitments from team for work over the next two months |
 | [2020-10-21](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-10-21) | Progress updates |
 | [2020-11-04](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-11-04) | Further progress updates and grammar outline |
+| [2020-11-11](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-11-11) | Planning meeting for 2021 activities |
+| [2020-11-18](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-11-18) | Discussion of R-Instat architecture and processes |
+| [2020-12-02](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-12-02) | Requirements gathering for Climsoft station metadata |

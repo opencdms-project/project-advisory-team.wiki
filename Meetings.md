@@ -53,6 +53,6 @@ Adopted meeting reports from the OpenCDMS Project Advisory Team meetings are ava
 | [2021-03-24][PTT-17] | Presentation on MCH Web API. SWA-WG and pygeoapi discussion | 
 
 
-[PTT-15]: https://github.com/opencdms/opencdms-project/wiki/~RI-2021-03-03
-[PTT-16]: https://github.com/opencdms/opencdms-project/wiki/~RI-2021-03-17
+[PTT-15]: https://github.com/opencdms/opencdms-project/wiki/~PTT-2021-03-03
+[PTT-16]: https://github.com/opencdms/opencdms-project/wiki/~PTT-2021-03-17
 [PTT-17]: https://github.com/opencdms/opencdms-project/wiki/~PTT-2021-03-17

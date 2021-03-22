@@ -35,9 +35,24 @@ Adopted meeting reports from the OpenCDMS Project Advisory Team meetings are ava
 | [2020-12-02](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-12-02) | Requirements gathering for Climsoft station metadata |
 | [2020-12-09](https://github.com/opencdms/opencdms-project/wiki/~PTT-2020-12-09) | Summary for OpenCDMS 2020 report and current roadmap |
 
+
 --- 
 ## Reference Implementation Working Group (RI-WG)
 
 | Meeting date | Summary |
 |--------------|---------|
-| [2021-03-03](https://github.com/opencdms/opencdms-project/wiki/~RI-2021-03-03) | Overview of the aims and objectives of the group | 
+| [2021-03-03][RI1] | Overview of the aims and objectives of the group | 
+| [2021-03-17][RI2] | Commitment to work on Data Model Standard |
+
+
+--- 
+## Simple Web API Working Group (SWA-WG)
+
+| Meeting date | Summary |
+|--------------|---------|
+| [2021-03-24][PTT-17] | Presentation on MCH Web API. SWA-WG and pygeoapi discussion | 
+
+
+[RI1]: https://github.com/opencdms/opencdms-project/wiki/~RI-2021-03-03
+[RI2]: https://github.com/opencdms/opencdms-project/wiki/~RI-2021-03-17
+[PTT-17]: https://github.com/opencdms/opencdms-project/wiki/~PTT-2021-03-17

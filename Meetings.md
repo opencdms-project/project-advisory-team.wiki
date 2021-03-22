@@ -43,16 +43,17 @@ Adopted meeting reports from the OpenCDMS Project Advisory Team meetings are ava
 |--------------|---------|
 | [2021-03-03][PTT-15] | Overview of the aims and objectives of the group | 
 | [2021-03-17][PTT-16] | Commitment to work on Data Model Standard |
-
+| [2021-03-24][PTT-17] | Presentation on MCH Web API. SWA-WG and pygeoapi discussion | 
 
 --- 
 ## Simple Web API Working Group (SWA-WG)
 
 | Meeting date | Summary |
 |--------------|---------|
-| [2021-03-24][PTT-17] | Presentation on MCH Web API. SWA-WG and pygeoapi discussion | 
+| [2021-03-31][PTT-18] | Presentation on MCH Web API. SWA-WG and pygeoapi discussion | 
 
 
 [PTT-15]: https://github.com/opencdms/opencdms-project/wiki/~PTT-2021-03-03
 [PTT-16]: https://github.com/opencdms/opencdms-project/wiki/~PTT-2021-03-17
-[PTT-17]: https://github.com/opencdms/opencdms-project/wiki/~PTT-2021-03-17
+[PTT-17]: https://github.com/opencdms/opencdms-project/wiki/~PTT-2021-03-24
+[PTT-18]: https://github.com/opencdms/opencdms-project/wiki/~PTT-2021-03-31

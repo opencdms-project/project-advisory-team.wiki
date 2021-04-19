@@ -13,7 +13,7 @@ Adopted meeting reports from the OpenCDMS Project Advisory Team meetings are ava
 - [2020-12-16_OpenCDMS_Project_Advisory_Team.pdf](https://github.com/opencdms/opencdms-project/blob/master/meetings/2020-12-16_OpenCDMS_Project_Advisory_Team.pdf)
 
 ### 2021
-- [2021-03-10_OpenCDMS_Project_Advisory_Team.pdf](https://github.com/opencdms/opencdms-project/blob/master/meetings/2021-03-10_OpenCDMS_Project_Advisory_Team.pdf)
+- [2021-02-10_OpenCDMS_Project_Advisory_Team.pdf](https://github.com/opencdms/opencdms-project/blob/master/meetings/2021-03-10_OpenCDMS_Project_Advisory_Team.pdf)
 
 --- 
 ## Project Technical Team (PTT)
